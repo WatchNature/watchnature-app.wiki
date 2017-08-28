@@ -15,7 +15,7 @@ Sean, Brady, Nick, Mikhail, Jamie and Alicia all set up accounts and posted cont
 
 Sean fixed bugs for a couple weeks.  
 
-Sean got us deployed on https://alpha.watchnature.co using as a progressive web app using Nuxt. 
+Sean got us deployed on https://alpha.watchnature.co as a progressive web app using Nuxt. 
 
 ![](https://d3vv6lp55qjaqc.cloudfront.net/items/0K1D1V042I0d0J2z2G3p/Image%202017-08-11%20at%205.31.33%20AM.png?X-CloudApp-Visitor-Id=1683443&v=5e52175f)
 
