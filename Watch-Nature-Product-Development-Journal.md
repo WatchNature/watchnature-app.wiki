@@ -17,11 +17,11 @@ Sean fixed bugs for a couple weeks.
 
 Sean got us deployed on https://alpha.watchnature.co using as a progressive web app using Nuxt. 
 
-![](https://cl.ly/ly3K)
+![](https://d3vv6lp55qjaqc.cloudfront.net/items/0K1D1V042I0d0J2z2G3p/Image%202017-08-11%20at%205.31.33%20AM.png?X-CloudApp-Visitor-Id=1683443&v=5e52175f)
 
 There was much rejoicing. 
 
-![](http://gph.is/2cFZYNh)
+![](https://media.giphy.com/media/AnJD3UK361560/giphy.gif)
 
 In September we're gearing up to start the fully designed mockups and prototypes for Epics in [Alpha 0.1](https://github.com/WatchNature/watchnature-app/milestone/2) and beginning to build our user and species profiles. 
 
